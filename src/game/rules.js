@@ -45,7 +45,7 @@ export function timeForLevel(lvl) { return Math.max(70 - lvl * 4, 30); }
 
 export function freshMeta() {
   return {
-    roles: { deaf: null, mute: null, blind: null },
+  roles: { deaf: '', mute: '', blind: '' },
     status: 'lobby',
     statusAt: Date.now(),
     level: 1,
